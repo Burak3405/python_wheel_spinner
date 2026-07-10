@@ -82,7 +82,7 @@ def eliminate_winner():
         
         eliminate_button.config(state=tk.DISABLED)
 
-# --- GUI SETUP ---
+# GUI 
 window = tk.Tk()
 window.title("Wheel Spinner")
 window.geometry("400x500")
